@@ -1,8 +1,7 @@
 import OpenAI from "openai";
+process.loadEnvFile(".env");
 
-const client = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
+const client = new OpenAI();
 
 const response = await client.responses.create({
   model: "gpt-5.5",
